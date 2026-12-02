@@ -17,7 +17,13 @@ This repository contains advanced Python scripts designed to process, analyze, a
 * **Cross-Sectional Slicing:** Extracts latitude-longitude slices across specific urban/geographical transects (e.g., Taichung/Taiping regions).
 * **PBL Height Estimation:** Computes potential temperature ($\theta$) profiles to diagnose the boundary layer top using the standard threshold method ($\theta \ge \min(\theta) + 0.5\text{ K}$).
 * **Topographic Masking:** Applies terrain masking (`masked_where`) to accurately shade out subterranean grid points.
+---
 
+| | | |
+| :---: | :---: | :---: |
+| ![T00](T_000.png) | ![T18](T_018.png) | ![T36](T_036.png) |
+
+---
 ### 3. Column-Integrated Mass Density & Chemical Ratios
 * **Vertical Integration:** Computes air density and layer thicknesses ($\Delta z$) to calculate the vertically-integrated $NO_x$ mass density ($\text{mg/m}^2$).
 * **Chemical Regime Analysis:** Evaluates spatial variations in the $\text{NO}_2/\text{NO}_x$ ratio to infer photochemical aging and emission source proximity.
