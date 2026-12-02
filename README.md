@@ -19,9 +19,13 @@ This repository contains advanced Python scripts designed to process, analyze, a
 * **Topographic Masking:** Applies terrain masking (`masked_where`) to accurately shade out subterranean grid points.
 ---
 
-| | | | |
-| :---: | :---: | :---: | :---: |
-| ![T18](T_018.png) | ![T36](T_036.png) | ![T72](T_072.png) | ![T108](T_108.png) |
+| | |
+| :---: | :---: |
+| ![T18](T_018.png) | ![T36](T_036.png) | 
+
+| | |
+| :---: | :---: |
+| ![T72](T_072.png) | ![T108](T_108.png) |
 
 ---
 ### 3. Column-Integrated Mass Density & Chemical Ratios
